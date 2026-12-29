@@ -1,6 +1,6 @@
 [package]
 name = "atlas-123-wetreducer"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Splits audio into 5 bands and replaces pieces of your mix with pure sine or square waves"
