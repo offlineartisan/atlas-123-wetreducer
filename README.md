@@ -1,10 +1,16 @@
 # atlas-123-wetreducer
 
-Splits audio into 5 bands and replaces pieces of your mix with pure sine or square waves
+**Band graft** · Resynthesize tracked pitches across five bands.
+
+![Atlas 123 Band graft CLAP editor with Replace, Square, Tracking and Blend controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [yonie/WetReducer](https://github.com/yonie/WetReducer) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Splits audio into 5 bands and replaces pieces of your mix with pure sine or square waves
 
 ## Download (Linux & macOS CLAP)
 
